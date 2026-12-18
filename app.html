@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.117.2/dist/umd/supabase.js; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self' https://lerszozyqrinnwomvdrl.supabase.co wss://lerszozyqrinnwomvdrl.supabase.co; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>ProReich</title>
+<link rel="icon" type="image/svg+xml" href="icono.svg">
+<link rel="stylesheet" href="estilos.css">
+</head>
+<body data-pagina="app">
+<a class="salto" href="#contenido">Saltar al contenido</a>
+<div class="app">
+  <header class="cabecera">
+    <a class="marca" href="#proyectos"><img src="icono.svg" alt="" width="28" height="28"><span>ProReich</span></a>
+    <div class="sesion">
+      <span id="quien" class="quien"></span>
+      <button id="salir" class="btn small" type="button" hidden>Cerrar sesión</button>
+    </div>
+  </header>
+  <nav id="nav" class="nav" aria-label="Pantallas"></nav>
+  <main id="contenido" class="contenido" tabindex="-1"></main>
+</div>
+<!-- Orden de docs/diseno.md §1: configuración, cliente, datos y base de la UI; engines; pantallas. -->
+<script src="config.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.117.2/dist/umd/supabase.js" integrity="sha384-Rj26LVGvoeRVR6+mwQmFfcR3QOBEwT+ZmuCWpuiqeTzJpCs0ER4ITAWGb4Hiy3Ok" crossorigin="anonymous"></script>
+<script src="datos.js"></script>
+<script src="ui-base.js"></script>
+<script src="contratos-engine.js"></script>
+<script src="precios-engine.js"></script>
+<script src="fechas-engine.js"></script>
+<script src="proyecto-engine.js"></script>
+<script src="grafica-precios.js"></script>
+<script src="ui-commodities.js"></script>
+<script src="ui-contratos.js"></script>
+<script src="ui-precios.js"></script>
+<script src="ui-logistica.js"></script>
+<script src="ui-personal.js"></script>
+<script src="ui-proyectos.js"></script>
+<script src="ui-caso.js"></script>
+</body>
+</html>
